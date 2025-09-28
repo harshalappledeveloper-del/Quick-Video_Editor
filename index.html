@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Frame Screenshot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Video Frame Screenshot</h1>
+        <input type="file" id="video-upload" accept="video/*">
+        
+        <div id="video-player-container" class="hidden">
+            <video id="video-player" controls></video>
+            <input type="range" id="frame-slider" min="0" max="100" step="any" value="0">
+            <div class="controls">
+                <button id="capture-frame">Capture Frame</button>
+                <button id="screenshot-last-frame">Screenshot & Download Last Frame</button>
+            </div>
+        </div>
+
+        <div id="screenshot-container" class="hidden">
+            <h2>Screenshot Preview</h2>
+            <canvas id="canvas" style="display: none;"></canvas>
+            <img id="screenshot-preview" src="" alt="Screenshot Preview">
+            <a id="download-link" class="button" download="screenshot.png">Download Screenshot</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

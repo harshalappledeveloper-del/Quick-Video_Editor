@@ -1,0 +1,82 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 800px;
+    width: 90%;
+}
+
+h1, h2 {
+    color: #1a1a1a;
+}
+
+#video-upload {
+    margin-bottom: 1.5rem;
+    display: block;
+    margin: 0 auto 1.5rem auto;
+}
+
+#video-player-container.hidden,
+#screenshot-container.hidden {
+    display: none;
+}
+
+#video-player {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+#frame-slider {
+    width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.controls {
+    margin-bottom: 1.5rem;
+}
+
+button, .button {
+    background-color: #007aff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px;
+    transition: background-color 0.3s;
+}
+
+button:hover, .button:hover {
+    background-color: #0056b3;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+#screenshot-preview {
+    max-width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
